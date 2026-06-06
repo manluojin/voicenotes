@@ -35,3 +35,9 @@ coverage
 .env.development.local
 .env.test.local
 .env.production.local
+
+.vercel
+.env*
+
+# Trae AI
+.trae
