@@ -1,0 +1,69 @@
+.markdown-body {
+  @apply text-gray-900 dark:text-gray-100;
+}
+
+.markdown-body h1 {
+  @apply text-3xl font-bold mb-4 mt-6;
+}
+
+.markdown-body h2 {
+  @apply text-2xl font-bold mb-3 mt-5;
+}
+
+.markdown-body h3 {
+  @apply text-xl font-bold mb-2 mt-4;
+}
+
+.markdown-body p {
+  @apply mb-4 leading-relaxed;
+}
+
+.markdown-body ul,
+.markdown-body ol {
+  @apply mb-4 pl-6;
+}
+
+.markdown-body li {
+  @apply mb-1;
+}
+
+.markdown-body ul li {
+  @apply list-disc;
+}
+
+.markdown-body ol li {
+  @apply list-decimal;
+}
+
+.markdown-body code {
+  @apply bg-gray-100 dark:bg-gray-800 px-1.5 py-0.5 rounded text-sm;
+}
+
+.markdown-body pre {
+  @apply bg-gray-100 dark:bg-gray-800 p-4 rounded-lg overflow-x-auto mb-4;
+}
+
+.markdown-body pre code {
+  @apply bg-transparent p-0 text-sm;
+}
+
+.markdown-body blockquote {
+  @apply border-l-4 border-primary pl-4 italic my-4 text-gray-600 dark:text-gray-400;
+}
+
+.markdown-body a {
+  @apply text-primary hover:underline;
+}
+
+.markdown-body table {
+  @apply w-full border-collapse mb-4;
+}
+
+.markdown-body th,
+.markdown-body td {
+  @apply border border-gray-300 dark:border-gray-700 px-4 py-2;
+}
+
+.markdown-body th {
+  @apply bg-gray-100 dark:bg-gray-800 font-semibold;
+}
